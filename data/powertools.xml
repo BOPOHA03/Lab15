@@ -1,0 +1,47 @@
+<powerTools xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="powertools.xsd">
+    <tool>
+        <model>Bosch GSB 18V-55</model>
+        <handy>двуручное</handy>
+        <origin>Германия</origin>
+        <tc>
+            <powerConsumption>среднее</powerConsumption>
+            <performance>200</performance>   <!-- единиц в час -->
+            <battery>да</battery>
+        </tc>
+        <material>пластик, металл</material>
+    </tool>
+    <tool>
+        <model>Makita HP333D</model>
+        <handy>одноручное</handy>
+        <origin>Япония</origin>
+        <tc>
+            <powerConsumption>низкое</powerConsumption>
+            <performance>150</performance>
+            <battery>да</battery>
+        </tc>
+        <material>пластик, сталь</material>
+    </tool>
+    <tool>
+        <model>DeWalt DCD796</model>
+        <handy>двуручное</handy>
+        <origin>Германия</origin>
+        <tc>
+            <powerConsumption>высокое</powerConsumption>
+            <performance>300</performance>
+            <battery>да</battery>
+        </tc>
+        <material>металл, резина</material>
+    </tool>
+    <tool>
+        <model>Ryobi R18PD7</model>
+        <handy>одноручное</handy>
+        <origin>Китай</origin>
+        <tc>
+            <powerConsumption>среднее</powerConsumption>
+            <performance>180</performance>
+            <battery>да</battery>
+        </tc>
+        <material>пластик</material>
+    </tool>
+</powerTools>
